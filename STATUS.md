@@ -1,8 +1,8 @@
 # Status for strømmene
 
-Sist sjekket: 2026-12-14 23:50 UTC
+Sist sjekket: 2026-12-21 13:46 UTC
 
-259 av 269 strømmer svarte.
+257 av 269 strømmer svarte.
 
 Kanaler merket «av lufta» er ventet å ikke svare: kilden er ikke koblet til, og Icecast fjerner mount-punktet da.
 
@@ -126,8 +126,8 @@ Kanaler merket «av lufta» er ventet å ikke svare: kilden er ikke koblet til, 
 | 51 | Radio Rock | AAC høy | ✅ OK | HTTP 200 audio/aacp |
 | 52 | Kiss | MP3 høy | ✅ OK | HTTP 200 audio/mpeg |
 | 52 | Kiss | AAC høy | ✅ OK | HTTP 200 audio/aacp |
-| 53 | Radio 1 | MP3 høy | ✅ OK | HTTP 200 audio/mpeg |
-| 53 | Radio 1 | AAC høy | ✅ OK | HTTP 200 audio/aacp |
+| 53 | Radio 1 | MP3 høy | ❌ Død | HTTP 502 |
+| 53 | Radio 1 | AAC høy | ❌ Død | HTTP 502 |
 | 54 | Norsk Pop | MP3 høy | ✅ OK | HTTP 200 audio/mpeg |
 | 54 | Norsk Pop | AAC høy | ✅ OK | HTTP 200 audio/aacp |
 | 55 | Radio Vinyl | MP3 høy | ✅ OK | HTTP 200 audio/mpeg |
