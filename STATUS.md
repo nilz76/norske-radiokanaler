@@ -1,6 +1,6 @@
 # Status for strømmene
 
-Sist sjekket: 2026-12-21 13:46 UTC
+Sist sjekket: 2026-12-28 15:02 UTC
 
 257 av 269 strømmer svarte.
 
